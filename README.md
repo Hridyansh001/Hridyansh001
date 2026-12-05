@@ -107,7 +107,7 @@ Strengthening problem-solving skills through **C++ and Java**, focusing on data 
 ## Activity-Contribution Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hridyansh001&theme=tokyo-night&hide_border=true&area=true" width="95%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Hridyansh001&theme=github-compact" width="95%" />
 </div>
 
 <p align="center">
