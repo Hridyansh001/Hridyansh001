@@ -79,17 +79,65 @@ Strengthening problem-solving skills through **C++ and Java**, focusing on data 
 
 </div>
 
----
 
 ## Projects
-| Project | Description | What I Learned | Tech | Link |
-|---|---|---|---|---|
-| **ShadowGuard — Sensitive Data Leakage Prevention System** | Security-focused platform that detects sensitive information in prompts before submission to third-party LLM platforms. Features real-time data detection, sensitive information masking, risk classification, browser extension protection, and an administrative dashboard for monitoring security alerts. | Strengthened understanding of cybersecurity, sensitive data detection, regex-based pattern matching, entropy-based secret detection, text masking, REST API development, JWT authentication, database integration, browser extension development, and secure backend architecture. | Java, Spring Boot, PostgreSQL, React, JavaScript, JWT, Manifest V3 | https://github.com/Hridyansh001/ShadowGuard-Compiled |
-| **Criminal Record Management System (CRMS)** | Full-stack criminal record management platform designed to manage FIR records, user accounts, criminal information, and related law enforcement data. Includes user registration, login authentication, database-backed record management, and a structured backend for handling criminal records. | Strengthened understanding of relational database design, ER modeling, SQL queries and joins, entity relationships, Spring Boot architecture, REST APIs, authentication, backend validation, and CRUD operations. | Java, Spring Boot, MySQL, HTML, CSS, JavaScript, Maven | https://github.com/Hridyansh001/crimemanagementsystem-compiled / |
-| **PhishRadar — Phishing URL Detection System** | Cybersecurity project focused on identifying potentially malicious and phishing URLs through pattern-based detection and URL analysis. Uses URL characteristics and suspicious domain patterns to flag potentially harmful links. | Strengthened understanding of phishing attack techniques, URL parsing, regex-based detection, suspicious domain identification, false-positive handling, input validation, and security-focused application development. | Java, Spring Boot, JavaScript, HTML, CSS, Regex | https://github.com/Hridyansh001/PhishRadar |
-| **Plant Generalization** | Plant-focused project exploring the generalization of plant-related characteristics across different samples and conditions, with an emphasis on organizing data and developing a structured approach to analysis. | Developed skills in problem decomposition, data organization, analytical thinking, technical documentation, and translating a project concept into an implementable solution. | c++ |https://github.com/Hridyansh001/c-project-on-plant-generalization |
-| **Multi-Answer Reasoning** | NLP research project focused on identifying and generating multiple valid answers to reasoning-based questions. Explores natural language understanding, semantic interpretation, and reasoning over questions that may have more than one correct answer. | Strengthened understanding of natural language processing, multi-answer evaluation, semantic similarity, reasoning tasks, dataset preprocessing, model evaluation, and experimental analysis. | Python, NLP, Machine Learning, Transformers | https://github.com/Hridyansh001/semeval2026-multiple-answers-reasoning |
----
+
+<table>
+  <colgroup>
+    <col width="18%">
+    <col width="27%">
+    <col width="27%">
+    <col width="18%">
+    <col width="10%">
+  </colgroup>
+  <thead>
+    <tr>
+      <th>Project</th>
+      <th>Description</th>
+      <th>What I Learned</th>
+      <th>Tech</th>
+      <th>Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>ShadowGuard — Sensitive Data Leakage Prevention System</strong></td>
+      <td>Security-focused platform that detects sensitive information in prompts before submission to third-party LLM platforms. Features real-time data detection, sensitive information masking, risk classification, browser extension protection, and an administrative dashboard for monitoring security alerts.</td>
+      <td>Strengthened understanding of cybersecurity, sensitive data detection, regex-based pattern matching, entropy-based secret detection, text masking, REST API development, JWT authentication, database integration, browser extension development, and secure backend architecture.</td>
+      <td>Java, Spring Boot, PostgreSQL, React, JavaScript, JWT, Manifest V3</td>
+      <td><a href="https://github.com/Hridyansh001/ShadowGuard-Compiled">GitHub</a></td>
+    </tr>
+    <tr>
+      <td><strong>Criminal Record Management System (CRMS)</strong></td>
+      <td>Full-stack criminal record management platform designed to manage FIR records, user accounts, criminal information, and related law enforcement data. Includes user registration, login authentication, database-backed record management, and a structured backend for handling criminal records.</td>
+      <td>Strengthened understanding of relational database design, ER modeling, SQL queries and joins, entity relationships, Spring Boot architecture, REST APIs, authentication, backend validation, and CRUD operations.</td>
+      <td>Java, Spring Boot, MySQL, HTML, CSS, JavaScript, Maven</td>
+      <td><a href="https://github.com/Hridyansh001/crimemanagementsystem-compiled">GitHub</a></td>
+    </tr>
+    <tr>
+      <td><strong>PhishRadar — Phishing URL Detection System</strong></td>
+      <td>Cybersecurity project focused on identifying potentially malicious and phishing URLs through pattern-based detection and URL analysis. Uses URL characteristics and suspicious domain patterns to flag potentially harmful links.</td>
+      <td>Strengthened understanding of phishing attack techniques, URL parsing, regex-based detection, suspicious domain identification, false-positive handling, input validation, and security-focused application development.</td>
+      <td>Java, Spring Boot, JavaScript, HTML, CSS, Regex</td>
+      <td><a href="https://github.com/Hridyansh001/PhishRadar">GitHub</a></td>
+    </tr>
+    <tr>
+      <td><strong>Plant Generalization</strong></td>
+      <td>Plant-focused project exploring the generalization of plant-related characteristics across different samples and conditions, with an emphasis on organizing data and developing a structured approach to analysis.</td>
+      <td>Developed skills in problem decomposition, data organization, analytical thinking, technical documentation, and translating a project concept into an implementable solution.</td>
+      <td>C++</td>
+      <td><a href="https://github.com/Hridyansh001/c-project-on-plant-generalization">GitHub</a></td>
+    </tr>
+    <tr>
+      <td><strong>Multi-Answer Reasoning</strong></td>
+      <td>NLP research project focused on identifying and generating multiple valid answers to reasoning-based questions. Explores natural language understanding, semantic interpretation, and reasoning over questions that may have more than one correct answer.</td>
+      <td>Strengthened understanding of natural language processing, multi-answer evaluation, semantic similarity, reasoning tasks, dataset preprocessing, model evaluation, and experimental analysis.</td>
+      <td>Python, NLP, Machine Learning, Transformers</td>
+      <td><a href="https://github.com/Hridyansh001/semeval2026-multiple-answers-reasoning">GitHub</a></td>
+    </tr>
+  </tbody>
+</table>
+
 
 ## GitHub Stats
 
