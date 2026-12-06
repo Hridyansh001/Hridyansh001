@@ -105,10 +105,20 @@ Strengthening problem-solving skills through **C++ and Java**, focusing on data 
 ---
 ![GitHub Contribution Snake](https://raw.githubusercontent.com/hridyansh001/hridyansh001/output/github-contribution-grid-snake-dark.svg)
 ## Activity-Contribution Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Hridyansh001&theme=github-compact" width="95%" />
-</div>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Hridyansh001&custom_title=Hridyansh%27s%20Contributions&days=35&bg_color=0d1117&title_color=e6edf3&color=8b949e&line=3fb950&point=3fb950&area=true&area_color=1f4d2b&grid=false&height=260&hide_border=true"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Hridyansh001&custom_title=Hridyansh%27s%20Contributions&days=35&bg_color=ffffff&title_color=1f2328&color=59636e&line=1a7f37&point=1a7f37&area=true&area_color=dafbe1&grid=false&height=260&hide_border=true"
+  />
+  <img
+    alt="Hridyansh's Contributions"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Hridyansh001&custom_title=Hridyansh%27s%20Contributions&days=35&bg_color=0d1117&title_color=e6edf3&color=8b949e&line=3fb950&point=3fb950&area=true&area_color=1f4d2b&grid=false&height=260&hide_border=true"
+  />
+</picture>
 
 <p align="center">
   <em>"Trying to do better each day"</em>
