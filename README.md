@@ -107,6 +107,13 @@ Strengthening problem-solving skills through **C++ and Java**, focusing on data 
       <td><a href="https://github.com/Hridyansh001/ShadowGuard-Compiled">GitHub</a></td>
     </tr>
     <tr>
+     <tr>
+  <td><strong>Aegis Logistics</strong></td>
+  <td>Full-stack tactical logistics simulation engine designed to manage multi-echelon supply distribution, threat-weighted convoy routing, and real-time corridor disruptions. Includes FEFO batch allocation with row-level concurrency locking, automatic rerouting on simulated strikes, a hybrid pgvector RAG doctrine advisor, and an interactive Leaflet map dashboard.</td>
+  <td>Strengthened understanding of graph algorithms (threat-weighted Dijkstra), PostgreSQL concurrency control (FOR UPDATE SKIP LOCKED), ACID transaction rollbacks, vector similarity search with pgvector, FastAPI REST architecture, Pydantic validation, and client-side state synchronization.</td>
+  <td>Python, FastAPI, SQLAlchemy, PostgreSQL, pgvector, Pydantic, HTML, CSS, JavaScript, Leaflet</td>
+  <td><a href="https://github.com/Hridyansh001/Aegis-Logistics">GitHub</a></td>
+</tr>
       <td><strong>Criminal Record Management System (CRMS)</strong></td>
       <td>Full-stack criminal record management platform designed to manage FIR records, user accounts, criminal information, and related law enforcement data. Includes user registration, login authentication, database-backed record management, and a structured backend for handling criminal records.</td>
       <td>Strengthened understanding of relational database design, ER modeling, SQL queries and joins, entity relationships, Spring Boot architecture, REST APIs, authentication, backend validation, and CRUD operations.</td>
