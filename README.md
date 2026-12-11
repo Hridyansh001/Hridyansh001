@@ -114,7 +114,7 @@ Strengthening problem-solving skills through **C++ and Java**, focusing on data 
   <td>Python, FastAPI, SQLAlchemy, PostgreSQL, pgvector, Pydantic, HTML, CSS, JavaScript, Leaflet</td>
   <td><a href="https://github.com/Hridyansh001/Aegis-Logistics">GitHub</a></td>
 </tr>
-      <td><strong>Criminal Record Management System (CRMS)</strong></td>
+      <td><strong>CaseVault</strong></td>
       <td>Full-stack criminal record management platform designed to manage FIR records, user accounts, criminal information, and related law enforcement data. Includes user registration, login authentication, database-backed record management, and a structured backend for handling criminal records.</td>
       <td>Strengthened understanding of relational database design, ER modeling, SQL queries and joins, entity relationships, Spring Boot architecture, REST APIs, authentication, backend validation, and CRUD operations.</td>
       <td>Java, Spring Boot, MySQL, HTML, CSS, JavaScript, Maven</td>
@@ -135,7 +135,7 @@ Strengthening problem-solving skills through **C++ and Java**, focusing on data 
       <td><a href="https://github.com/Hridyansh001/c-project-on-plant-generalization">GitHub</a></td>
     </tr>
     <tr>
-      <td><strong>Multi-Answer Reasoning</strong></td>
+      <td><strong>HiveMind</strong></td>
       <td>NLP research project focused on identifying and generating multiple valid answers to reasoning-based questions. Explores natural language understanding, semantic interpretation, and reasoning over questions that may have more than one correct answer.</td>
       <td>Strengthened understanding of natural language processing, multi-answer evaluation, semantic similarity, reasoning tasks, dataset preprocessing, model evaluation, and experimental analysis.</td>
       <td>Python, NLP, Machine Learning, Transformers</td>
