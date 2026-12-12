@@ -23,7 +23,7 @@ Exploring ML, Web, Systems and Cybersecurity — one layer at a time.
 - Exploring cloud technologies, scalable system architecture, and production-grade application design
 - Strengthening Core CS fundamentals and problem-solving skills
 - Developing aviation-focused technology projects involving analytics, AI-driven interfaces, and operational intelligence systems
-- Understanding how real-world software products are engineered, optimized, and deployed
+- Understanding how real-world software products are engineered, optimized, and deployed.
 
 ---
 
